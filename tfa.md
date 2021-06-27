@@ -1,4 +1,4 @@
-### Time-Frequency analysis
+# Time-Frequency analysis (TFA)
 
 Computes the short-time Fourier transform of samples of the selected channel and visualizes it in a form of a spectrogram. The TFA tracks the position indicator in the main window.
 

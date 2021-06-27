@@ -18,3 +18,4 @@ Computes the short-time Fourier transform of samples of the selected channel and
 * select filtration window applied to single-window samples pre FFT
 * select 1/f compensation - divides each pixel in the spectrogram by its frequency
 * select log compensation - logarithms each pixel
+* Control the gradient with left-mouse click + drag, reset with middle-mouse button

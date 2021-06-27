@@ -16,4 +16,4 @@ Use [linuxqtdeploy](https://github.com/probonopd/linuxdeployqt) to deploy a sing
    * deployer uses ld, try a adding the libraries to its path (ex. export LD_LIBRARY_PATH=/opt/Qt/5.9.5/gcc_64/bin/:$LD_LIBRARY_PATH )
 
 3. Missing libraries
-   * 
+   * I had a problem with qml/QtQuick/XmlListModel missing. I had to download it individually (sudo apt-get install qtdeclarative5-xmllistmodel-plugin) and texport path-to-it

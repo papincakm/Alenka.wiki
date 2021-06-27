@@ -16,3 +16,4 @@ The scalp map visualizes sample data in a single time step as a topographic map.
 * Select colormap
 * Select projection
 * Select Extrama -> local/custom
+* Control the gradient with left-mouse click + drag, reset with middle-mouse button

@@ -1,4 +1,4 @@
-### Scalp Map
+#### Scalp Map
 
 The scalp map visualizes sample data in a single time step as a topographic map. It visualizes the same data that is at the position indicator in the main window.
 

@@ -1,6 +1,6 @@
 # Linux deployer
 
-Use [linuxqtdeploy](https://github.com/probonopd/linuxdeployqt) to deploy a single image file. Works on upstream versions of Ubuntu based on the version of Ubuntu it is compiled in.
+Use [linuxqtdeploy](https://github.com/probonopd/linuxdeployqt) and [appimagetool](https://appimage.github.io/appimagetool/) to deploy a single image file. Works on upstream versions of Ubuntu based on the version of Ubuntu it is compiled in.
 
 ## How to
 1. Build Alenka in the standard way.

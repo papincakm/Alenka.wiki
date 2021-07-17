@@ -1,8 +1,8 @@
-# Linux deployer
+# Linux Deployer
 
 Use [linuxdeployqt](https://github.com/probonopd/linuxdeployqt) and [appimagetool](https://appimage.github.io/appimagetool/) to deploy a single image file. Works on upstream versions of Ubuntu based on the version of Ubuntu it is compiled in.
 
-## How to
+## How To
 1. Build Alenka in the standard way.
 2. cd to the build directory.
 3. Execute ```../misc/deploy/linuxdeployqt/setupAppdir.sh```.
@@ -11,7 +11,7 @@ Use [linuxdeployqt](https://github.com/probonopd/linuxdeployqt) and [appimagetoo
 6. Execute ```/path/to/linuxdeployqt-continuous-x86_64.AppImage appdir/usr/share/applications/alenka.desktop -appimage -qmldir=/path/to/Qt/5.9.5/gcc_64/qml/ -bundle-non-qt-libs```. ```linuxdeployqt``` copies required libraries into appdir and creates an image of it. This image won't be used and can be deleted.
 7. Execute ```rm appdir/AppRun```.
 8. Execute ```cp ../misc/deploy/linuxdeployqt/AppRun appdir/```. New AppRun as a fix for gstreamer library.
-9. Execute ```~/Downloads/appimagetool-x86_64.AppImage appdir```. Create a new image of ```appdir``` with new ```AppRun```.
+9. Execute ```/path/to/appimagetool-x86_64.AppImage appdir```. Create a new image of ```appdir``` with new ```AppRun```.
 
 This process contains a fix for video player that doesn't work without the gstreamer library. Feel free to skip the 4. step and use the image created by ```linuxdeployqt``` in the 5. step. The image is about half the size of the final one and will work on other computers, but without the video player functionality.
 

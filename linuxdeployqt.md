@@ -12,8 +12,7 @@ Use [linuxdeployqt](https://github.com/probonopd/linuxdeployqt) and [appimagetoo
 7. Execute ```rm appdir/AppRun```.
 8. Execute ```cp ../misc/deploy/linuxdeployqt/AppRun appdir/```. New AppRun as a fix for gstreamer library.
 9. Execute ```/path/to/appimagetool-x86_64.AppImage appdir```. Create a new image of ```appdir``` with new ```AppRun```.
-
-This process contains a fix for video player that doesn't work without the gstreamer library. Feel free to skip the 4. step and use the image created by ```linuxdeployqt``` in the 5. step. The image is about half the size of the final one and will work on other computers, but without the video player functionality.
+10. Execute ```../misc/deploy/linuxdeployqt/setupFinalDir.sh``` to create final compressed app directory.
 
 ## Troubleshooting
 1. Use linuxdeployqt -verbose=3 to print all info
